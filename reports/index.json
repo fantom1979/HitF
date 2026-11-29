@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-235530-2je5",
+      "title": "Sister Less",
+      "commanders": [
+        "Sister Less"
+      ],
+      "guild": {
+        "id": "0C46B86F-40BD-F011-8467-122223FBD123",
+        "name": "Rez Build N Use",
+        "tag": "HitF"
+      },
+      "dateStart": "2026-11-29T04:55:30.000Z",
+      "dateEnd": "2026-11-29T06:11:13.037Z",
+      "dateLabel": "11/28/2026, 11:55:30 PM - 11/29/2026, 1:11:13 AM",
+      "url": "https://fantom1979.github.io/HitF/?report=20261128-235530-2je5",
+      "publishedBy": "fantom1979",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 16,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 60
+      }
+    },
+    {
       "id": "20261128-010115-eh57",
       "title": "Lust Less",
       "commanders": [
