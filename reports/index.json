@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261211-232530-2z9a",
+      "title": "Lust Less",
+      "commanders": [
+        "Lust Less"
+      ],
+      "guild": {
+        "id": "0C46B86F-40BD-F011-8467-122223FBD123",
+        "name": "Rez Build N Use",
+        "tag": "HitF"
+      },
+      "dateStart": "2026-12-12T04:25:30.000Z",
+      "dateEnd": "2026-12-12T05:32:04.529Z",
+      "dateLabel": "12/11/2026, 11:25:30 PM - 12/12/2026, 12:32:04 AM",
+      "url": "https://fantom1979.github.io/HitF/?report=20261211-232530-2z9a",
+      "publishedBy": "fantom1979",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 18,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 32
+      }
+    },
     {
       "id": "20261202-000649-wg5q",
       "title": "Arxidotroxa",
