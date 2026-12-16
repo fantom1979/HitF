@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261216-000635-2h91",
+      "title": "Arxidotroxa, Lust Less",
+      "commanders": [
+        "Arxidotroxa",
+        "Lust Less"
+      ],
+      "guild": {
+        "id": "0C46B86F-40BD-F011-8467-122223FBD123",
+        "name": "Rez Build N Use",
+        "tag": "HitF"
+      },
+      "dateStart": "2026-12-16T05:06:35.000Z",
+      "dateEnd": "2026-12-16T06:05:14.623Z",
+      "dateLabel": "12/16/2026, 12:06:35 AM - 12/16/2026, 1:05:14 AM",
+      "url": "https://fantom1979.github.io/HitF/?report=20261216-000635-2h91",
+      "publishedBy": "fantom1979",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 26
+      }
+    },
+    {
       "id": "20261211-232530-2z9a",
       "title": "Lust Less",
       "commanders": [
